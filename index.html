@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situs Blog Semantik | Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Struktur Web Dinamis dengan Flexbox</h1>
+        <nav>
+            <a href="#beranda-utama">Beranda</a> 
+            <a href="#section-tutorial">Tutorial</a> 
+            <a href="#section-kontak">Kontak</a> 
+        </nav>
+    </header>
+
+    <main class="main-content">
+        
+        <article class="main-article" id="beranda-utama"> 
+            <h2>Selamat Datang di Dunia Semantic HTML</h2>
+            <p><strong>HTML Semantik</strong> adalah fondasi web modern. Praktik ini memastikan setiap bagian dari struktur web Anda memiliki makna yang jelas, membantu alat aksesibilitas dan mesin pencari.</p>
+            
+            <section id="section-tutorial"> 
+                <h3>Panduan Singkat Flexbox</h3>
+                <p>Berikut adalah langkah-langkah dasar untuk memulai Flexbox, teknik utama yang digunakan untuk menata halaman ini tanpa menggunakan <code>float</code>:</p>
+                <ul>
+                    <li>1. Tentukan kontainer: Berikan properti <code>display: flex;</code> pada elemen induk.</li>
+                    <li>2. Atur arah: Gunakan <code>flex-direction: row;</code> atau <code>column;</code> untuk mengatur susunan item anak.</li>
+                    <li>3. Distribusi ruang: Gunakan <code>justify-content</code> untuk sumbu utama.</li>
+                </ul>
+            </section>
+            
+            <section id="section-kontak">
+                <h3>Hubungi Kami</h3>
+                <p>Jika Anda memiliki pertanyaan lebih lanjut, silakan kirim email ke: kontak@websaya.com.</p>
+            </section>
+        </article>
+
+        <aside class="sidebar">
+            <h3>Sumber Daya Tambahan</h3>
+            <div class="image-container"> 
+                <img src="img/tata-letak-web.jpg" alt="Ilustrasi Tata Letak Flexbox" class="sidebar-img">
+            </div>
+            <ul>
+                <li><a href="#">Properti Penting Flexbox</a></li>
+                <li><a href="#">Mengapa pakai Semantic HTML?</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&#169; 2025 Studi Kasus Semantic Web. | <a href="#kebijakan">Kebijakan Privasi</a> | Kode dibuat oleh nadiasabill</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+/* Gaya Dasar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+    color: #343a40;
+}
+
+/* Flexbox - Body (Kolom Vertikal) */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+/* Header Styling - Flexbox (Baris Horizontal) */
+header {
+    background-color: #3498db;
+    color: white;
+    padding: 20px 40px;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+/* Flexbox - Main Content (Baris Horizontal) */
+.main-content {
+    display: flex; 
+    flex-direction: row; 
+    padding: 30px 40px;
+    gap: 30px; 
+    flex-grow: 1; 
+}
+
+/* Pembagian ruang Flex Item */
+.main-article {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 3; /* Mengambil 3/4 ruang */
+}
+
+.sidebar {
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    flex: 1; /* Mengambil 1/4 ruang */
+    display: flex; 
+    flex-direction: column;
+}
+
+/* Pengaturan Gambar (tata-letak-web.jpg) */
+.sidebar .sidebar-img {
+    display: block;
+    width: 100%;
+    height: auto; 
+    max-height: 200px; 
+    object-fit: cover; 
+    border-radius: 5px;
+    margin-bottom: 15px;
+    /* Gaya Simulasi JIKA gambar fisik belum ada */
+    background-color: #38c172; 
+    border: 1px solid #2d995c;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #343a40;
+    color: #adb5bd;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+/* Media Query Sederhana untuk Responsif */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column; 
+    }
+    
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    header nav {
+        padding-top: 10px;
+    }
+    
+    header nav a {
+        margin: 0 10px;
+    }
+}
